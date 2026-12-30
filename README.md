@@ -1,6 +1,6 @@
 # xxl-job-executor
 
-[![CI](https://github.com/suzhengit/xxl-job-executor-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/suzhengit/xxl-job-executor-rs/actions/workflows/ci.yml)
+[![CI](https://github.com/suzhengit/xxl-job-executor-rust/actions/workflows/ci.yml/badge.svg)](https://github.com/suzhengit/xxl-job-executor-rust/actions/workflows/ci.yml)
 
 An executor for [XXL-JOB](https://github.com/xuxueli/xxl-job) **3.x**, written in async Rust (tokio).
 
